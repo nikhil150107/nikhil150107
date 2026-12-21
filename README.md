@@ -41,9 +41,9 @@ I'm a third-year Computer Science (Data Science) student who enjoys hard algorit
 
 | Platform | Rank | Max Rating | Solved | Profile |
 |---|---|---|---|---|
-| **Codeforces** | Specialist | 1407 | 900+ | [invictus_07](https://codeforces.com/profile/invictus_07) |
-| **LeetCode** | Knight | 1901 | 450+ | [nikhil_mit](https://leetcode.com/u/nikhil_mit/) |
-| **CodeChef** | 3★ | 1600 | — | [nikhil_mit](https://www.codechef.com/users/nikhil_mit) |
+| **Codeforces** | Specialist | 1407 | 1000+ | [invictus_07](https://codeforces.com/profile/invictus_07) |
+| **LeetCode** | Knight | 1901 | 500+ | [nikhil_mit](https://leetcode.com/u/nikhil_mit/) |
+| **CodeChef** | 3★ | 1600 | 600+ | [nikhil_mit](https://www.codechef.com/users/nikhil_mit) |
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dinvictus_07&query=%24.result%5B0%5D.rating&label=CF%20Rating&style=for-the-badge&logo=codeforces&logoColor=white&color=1f8acb" alt="Codeforces current rating" />
