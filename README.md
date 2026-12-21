@@ -120,7 +120,7 @@ I'm a third-year Computer Science (Data Science) student who enjoys hard algorit
 
 ---
 
-## 📊 GitHub Stats (auto-updated every 6 hours)
+## 📊 GitHub Stats 
 
 <p align="center">
   <img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
