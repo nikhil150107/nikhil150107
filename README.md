@@ -84,7 +84,7 @@ Outside coursework, I lead technical initiatives at NOVA (Data Science Associati
   *September 2025 – August 2026*
 
 - **Technical Member** &mdash; **GeeksforGeeks Student Chapter**
-
+   *September 2025 – August 2026*
 ---
 
 ## Featured Projects
